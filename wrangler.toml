@@ -35,7 +35,7 @@ binding = "AI"
 # Then: npm run deploy
 [[kv_namespaces]]
 binding = "DB"
-id = ""
+id = "069941c523184cfbb2eb4d7facae8a78"
 
 # ── Optional custom domain (uncomment on your zone) ──
 # routes = [
